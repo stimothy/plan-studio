@@ -19,6 +19,7 @@ Agents start without the coordinator's conversation with the owner, so every bri
 - the files to read first, and the project rules to follow
 - how to know it is done, including the checks to run
 - what the agent must not do
+- whose change it is: ours, or a pull request from an outside contributor. The agent may not be able to tell, and [it decides which rules apply](../../CLAUDE.md#which-version-of-the-rules-applies)
 - what to report: everything under [Your report](../agents/builder.md#your-report) in the builder's definition that applies to the job
 
 Claude Code's built-in Explore, Plan and web-fetch agents do not load `CLAUDE.md` or these rules. Put the rules that matter into their briefs. Other agents may hold an older version than the one in their worktree; [Which version of the rules applies](../../CLAUDE.md#which-version-of-the-rules-applies) covers that.
@@ -47,7 +48,7 @@ A change is ready when all checks pass on the final commit and no high or medium
 Who decides to merge depends on whose change it is:
 
 - **Our own changes:** merge when ready. There is no need to ask the owner first.
-- **A pull request from an outside contributor:** never merge it without the owner's approval, however ready it is.
+- **A pull request from an outside contributor:** never merge it without the owner's approval, however ready it is. [Which version of the rules applies](../../CLAUDE.md#which-version-of-the-rules-applies) says how to handle one safely; read it before you start.
 
 ### CodeRabbit
 
