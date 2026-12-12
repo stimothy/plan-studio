@@ -44,7 +44,7 @@ For a tiny, low-risk change, such as a typo, skip the builder and reviewer and t
 
 A change is ready when all checks pass on the final commit and no high or medium findings are open. Two more conditions apply to every pull request:
 
-- CodeRabbit has finished reviewing the final commit, or has reported that it hit its rate limit. Wait for one or the other; the ruleset does not check this. If neither comes in a reasonable time, do not merge. Ask the owner.
+- CodeRabbit has finished reviewing the final commit, or has reported for that same commit that it hit its rate limit. A report about an earlier commit does not count. Wait for one or the other; the ruleset does not check this. If neither comes in a reasonable time, do not merge. Ask the owner.
 - Every review thread is resolved. The ruleset on `master` enforces this.
 
 Who decides to merge depends on whose change it is:
@@ -58,7 +58,7 @@ CodeRabbit (`coderabbitai`, the free version) reviews every pull request. Handle
 
 The free version sometimes reports that it has hit its rate limit. Then:
 
-- Its review does not block the merge, and the coordinator may move past it. This waives only CodeRabbit's part. Our own reviewer and all other checks still apply.
+- Its review of the commit the report is about does not block the merge, and the coordinator may move past it. This waives only CodeRabbit's part. Our own reviewer and all other checks still apply.
 - Findings it has already made must first be fixed, or answered with a written reason. A rejected high or medium finding still needs the agreement that step 6 requires, rate limit or not.
 - If the limit stops it from responding on a pull request, the coordinator may then tell it to resolve its comments with `@coderabbitai resolve`. That is only for rate limits. Never use it to get around something CodeRabbit wants changed or fixed.
 
