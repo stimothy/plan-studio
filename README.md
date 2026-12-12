@@ -29,7 +29,9 @@ There is no contributing guide yet; it is listed in the [backlog](docs/BACKLOG.m
 
 The maintainer is the only code owner. The choices listed under [What needs the owner](CLAUDE.md#what-needs-the-owner), such as architecture and dependencies, are the maintainer's to make.
 
-There are no tests or automated checks yet, so for now changes are checked by hand.
+CodeRabbit, an automated reviewer, comments on every pull request, and its comments need to be dealt with before a merge. A pull request from an outside contributor is merged only with the maintainer's approval. [When to merge](.claude/rules/coordinator.md#when-to-merge) has the details.
+
+There are no tests or CI yet, so apart from CodeRabbit's review, changes are checked by hand.
 
 ### Working with Claude Code
 

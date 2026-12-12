@@ -4,7 +4,7 @@ Plan Studio is an open source tool for people who direct projects that AI agents
 
 In this file and in `.claude/`, "the owner" means the maintainer of this repo, who directs the building of Plan Studio.
 
-Nothing is built yet: no code, stack, data format, install step, test or automated check. The form, stack, storage and connections are undecided and are the owner's to decide. Do not choose or assume any of them. See [what is undecided](docs/design/0001-architecture.md#what-is-undecided).
+Nothing is built yet: no code, stack, data format, install step, test or CI. The form, stack, storage and connections are undecided and are the owner's to decide. Do not choose or assume any of them. See [what is undecided](docs/design/0001-architecture.md#what-is-undecided).
 
 ## Which role you have
 
@@ -49,7 +49,7 @@ Decide small, reversible choices yourself and report what you chose. If a writte
 ## Git
 
 - Never push or force-push to the main branch, `master`. Everything reaches it through a pull request.
-- Only the coordinator pushes and merges.
+- Only the coordinator pushes, merges, and interacts with CodeRabbit, the review bot, on pull requests. [When to merge](.claude/rules/coordinator.md#when-to-merge) has the conditions.
 - Never work directly on `master`. Give each change its own branch, named `type/short-kebab-description`, for example `docs/documentation-baseline`.
 - Title pull requests `type: summary` or `type(scope): summary`, and write commit messages in the same style. The types are the [Conventional Commits](https://www.conventionalcommits.org/) ones, such as `feat`, `fix`, `docs` and `chore`. The repo allows only squash merges, so the pull request title becomes the commit message on `master`.
 - When a branch needs updating, rebase it. Do not merge `master` into it.

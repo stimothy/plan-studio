@@ -20,7 +20,8 @@ What has not been decided is listed in the [architecture document](design/0001-a
 | --- | --- | --- |
 | 2026-12-12 | A coordinator directs the work. Separate agents build and review each change. | [Coordinator workflow](../.claude/rules/coordinator.md#how-each-change-moves) |
 | 2026-12-12 | The coordinator picks the model and effort each time. Agent definitions do not fix them. | [Coordinator workflow](../.claude/rules/coordinator.md) |
-| 2026-12-12 | The coordinator may merge a ready change without asking. | [How each change moves](../.claude/rules/coordinator.md#how-each-change-moves) |
+| 2026-12-12 | The coordinator may merge our own changes without asking once they are ready. A pull request from an outside contributor needs the owner's approval. | [When to merge](../.claude/rules/coordinator.md#when-to-merge) |
+| 2026-12-12 | CodeRabbit, free version, reviews every pull request and is part of the merge checks. Its rate limit does not block a merge. | [CodeRabbit](../.claude/rules/coordinator.md#coderabbit) |
 | 2026-12-12 | Certain kinds of choice always go to the owner. | [What needs the owner](../CLAUDE.md#what-needs-the-owner) |
 | 2026-12-12 | Everything reaches `master` through a pull request, by squash merge, with Conventional Commits names. | [Git](../CLAUDE.md#git) |
 

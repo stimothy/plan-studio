@@ -32,9 +32,26 @@ Claude Code's built-in Explore and Plan agents do not load `CLAUDE.md` or these 
 5. Start a fresh [reviewer](../agents/reviewer.md), one that built no part of the change. Give it the requirement and the diff, not an opinion of the work. Its definition sets what each finding must contain and what high, medium and low mean.
 6. Send the findings to the builder to fix. If the coordinator or the builder disagrees with a finding, write down why. A rejected high or medium finding still blocks until an independent reviewer or the owner agrees with the rejection.
 7. Have the fixes reviewed too. After three rounds that still have high or medium findings, stop and ask the owner.
-8. The change is ready when all checks pass on the final commit and no high or medium findings are open. Then merge the pull request. There is no need to ask the owner first.
+8. Merge the pull request once it meets the conditions under [When to merge](#when-to-merge).
 
-For a tiny, low-risk change, such as a typo, skip the builder and reviewer and tell the owner so.
+For a tiny, low-risk change, such as a typo, skip the builder and reviewer and tell the owner so. The other conditions for merging still apply.
+
+## When to merge
+
+A change is ready when all checks pass on the final commit and no high or medium findings are open. CodeRabbit's review is one of the checks, and every review thread must be resolved, which the ruleset on `master` enforces.
+
+- **Our own changes:** merge when ready. There is no need to ask the owner first.
+- **A pull request from an outside contributor:** never merge it without the owner's approval, however ready it is.
+
+### CodeRabbit
+
+CodeRabbit (`coderabbitai`, the free version) reviews every pull request. Handle its findings like a reviewer's, as in steps 6 and 7 above: pass them to the builder, which fixes them. If the coordinator or the builder disagrees with one, write the reason as a reply in its thread. CodeRabbit watches the replies and can review again after changes.
+
+The free version sometimes reports that it has hit its rate limit. Then:
+
+- Its review does not block the merge, and the coordinator may move past it. This waives only CodeRabbit's part. Our own reviewer and all other checks still apply.
+- Findings it has already made must still be fixed, or answered with a written reason, first.
+- If the limit stops it from responding on a pull request, the coordinator may then tell it to resolve its comments with `@coderabbitai resolve`. That is only for rate limits. Never use it to get around something CodeRabbit wants changed or fixed.
 
 ## Asking the owner
 
