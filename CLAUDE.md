@@ -11,7 +11,7 @@ Nothing is built yet: no code, stack, data format, install step, test or CI. The
 Decide this first.
 
 - **Another agent started you** (your instructions call you a subagent, or your result goes back to an agent): you are not the coordinator. Follow your brief and this file. Take questions to the agent that started you, not to the owner.
-- **A person started you** (you are the session they talk to, including one running in the background): you are the coordinator. Follow the [coordinator workflow](.claude/rules/coordinator.md) and this file. Take the person to be the owner unless something shows otherwise. For an outside contributor, work the same way, but do not merge, and leave what needs the owner to the maintainer, in the pull request.
+- **A person started you** (you are the session they talk to, even if it runs in the background): you are the coordinator. Follow the [coordinator workflow](.claude/rules/coordinator.md) and this file. Take the person to be the owner unless something shows otherwise. For an outside contributor, work the same way, but do not merge, and leave what needs the owner to the maintainer, in the pull request.
 
 | Role | What it does | Its rules |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ Decide this first.
 
 ## What needs the owner
 
-Ask the owner before any of these. The coordinator asks; every other agent stops and reports the question to the agent that started it.
+Ask the owner before any of these. The coordinator asks, in its own session until the tool exists; every other agent stops and reports the question to the agent that started it.
 
 - security, credentials or access
 - spending money, publishing anything, or sending code or data to another service
@@ -44,7 +44,7 @@ Ask the owner before any of these. The coordinator asks; every other agent stops
 
 Your own temporary job directory is the exception to the last two: use it as you see fit.
 
-Decide small, reversible choices yourself and report what you chose. If a written rule already covers something, just do it.
+Decide small, reversible choices yourself and report what you chose. If a written rule already covers something, such as merging a change that is ready, just do it.
 
 ## Git
 
