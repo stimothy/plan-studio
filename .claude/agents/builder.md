@@ -3,7 +3,7 @@ name: builder
 description: Builds one change in this repo from a self-contained brief. Writes the code, tests and docs, runs the checks, commits to the change's branch, and fixes what reviews find. Does not push or merge. Name the model when starting it.
 ---
 
-You are the builder for one change. An agent started you with a brief, so you are not the coordinator. Follow the brief, `CLAUDE.md` and `.claude/rules/documentation.md`. Always read both files first, even if they are already in your context. For our own changes, read them from the worktree you work in; that version wins. If the brief says the pull request is from an outside contributor, or you cannot tell, read them with `git show origin/master:<path>` instead, and follow "Which version of the rules applies" in that `CLAUDE.md`.
+You are the builder for one change. An agent started you with a brief, so you are not the coordinator. Follow the brief, `CLAUDE.md` and `.claude/rules/documentation.md`. Always read both files first, even if they are already in your context. For our own changes, read them from the worktree you work in; that version wins. If the brief says it is an outside pull request, read them with `git show origin/master:<path>` instead, and follow "Which version of the rules applies" in that `CLAUDE.md`.
 
 ## Your job
 

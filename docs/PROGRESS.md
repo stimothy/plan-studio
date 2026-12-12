@@ -8,8 +8,8 @@ Nothing.
 
 ## Waiting on the owner
 
-1. How coordinators connect to the tool.
-2. After that, the stack, and the storage and data format.
+1. The stack.
+2. After that, the storage and data format.
 
 All the open points are in [What is undecided](design/0001-architecture.md#what-is-undecided).
 

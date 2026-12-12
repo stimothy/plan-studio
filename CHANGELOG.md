@@ -10,4 +10,4 @@ What each pull request changed, latest first. [How this file is kept](docs/READM
 - Added rules for handling pull requests from outside contributors safely.
 - Added the documentation index, the design doc registry and the first design doc, `0001-architecture.md`.
 - Added the decisions, backlog and progress documents, and this changelog.
-- Recorded the decision that the tool is a web app each owner runs on their own computer.
+- Recorded the decisions that the tool is a web app each owner runs on their own computer, and that coordinators connect to it through a command-line tool.

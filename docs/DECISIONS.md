@@ -10,6 +10,7 @@ What has not been decided is listed in the [architecture document](design/0001-a
 | --- | --- | --- |
 | 2026-12-12 | Plan Studio is built in the open, as an open source project that others may use. | [Purpose](design/0001-architecture.md#purpose) |
 | 2026-12-12 | The tool is a web app that each owner runs on their own computer and opens in a browser. It is not hosted; hosting could be added later. | [Form](design/0001-architecture.md#form) |
+| 2026-12-12 | Coordinators connect through a small command-line tool that comes with the app: one command sends a question, another waits in the background for the answer. An MCP server could be added later alongside it. | [Connection](design/0001-architecture.md#connection) |
 | 2026-12-12 | The repo's owner is its only code owner. | |
 | 2026-12-12 | This repo holds only the tool. Projects directed with it live in separate repos. | [Repo boundary](design/0001-architecture.md#repo-boundary) |
 | 2026-12-12 | Plan Studio is built with the same coordinator flow it serves, and eventually by using Plan Studio itself. | [Repo boundary](design/0001-architecture.md#repo-boundary) |

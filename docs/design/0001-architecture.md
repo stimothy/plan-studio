@@ -33,9 +33,15 @@ This is the intended flow once the tool exists:
 5. The owner responds in Plan Studio.
 6. The response gets back to the coordinator, which acts on it and passes on what other agents need.
 
-Steps 4 to 6 are what the tool has to make possible. How questions and responses travel between the coordinator and the tool is undecided. Until the tool exists, the coordinator asks and the owner answers in the coordinator's own session.
+Steps 4 to 6 are what the tool has to make possible. [Connection](#connection) says how questions and answers are to travel. Until the tool exists, the coordinator asks and the owner answers in the coordinator's own session.
 
 For the project of building Plan Studio, the rules behind steps 2 and 3 are [What needs the owner](../../CLAUDE.md#what-needs-the-owner) and [Asking the owner](../../.claude/rules/coordinator.md#asking-the-owner).
+
+## Connection
+
+Coordinators will connect through a small command-line tool that comes with the app. A coordinator runs one command to send a question, and another that waits in the background for the owner's answer. The aim is that the answer wakes the waiting coordinator. That wake-up step has yet to be proven with a prototype.
+
+An MCP server could be added later alongside the command-line tool.
 
 ## Repo boundary
 
@@ -47,9 +53,9 @@ Plan Studio is itself a project built with this flow, and eventually it will be 
 
 All of these are the maintainer's to decide. The list holds the open points known so far.
 
-- **Connection:** how coordinators send questions to the tool and get responses back, including from projects in other repos.
 - **Stack:** the languages, frameworks and other technology it is built with.
 - **Storage and data format:** what is kept, where, and in what shape.
+- **Command-line tool:** its commands, and how it talks to the app.
 - **Installing and running:** how an owner installs a copy and starts it.
 - **Grouping:** how decisions are grouped and shown, and how that fits with this repo's current rule that the coordinator asks one question at a time.
 - **Extent:** whether the tool carries anything besides questions and decisions, such as the coordinator's reports.
