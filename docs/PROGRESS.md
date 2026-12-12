@@ -8,10 +8,12 @@ Nothing.
 
 ## Waiting on the owner
 
-- The form and architecture of the tool. The open points are in [What is undecided](design/0001-architecture.md#what-is-undecided).
+1. How coordinators connect to the tool.
+2. After that, the stack, and the storage and data format.
+
+All the open points are in [What is undecided](design/0001-architecture.md#what-is-undecided).
 
 ## Next
 
 1. Add the contributor files listed in the [backlog](BACKLOG.md#gaps).
-2. Choose a stack, once the form and architecture are decided. This is also the owner's decision.
-3. Set up automated checks. These are also in the [backlog](BACKLOG.md#gaps).
+2. Set up automated checks, once the stack is chosen. These are also in the [backlog](BACKLOG.md#gaps).

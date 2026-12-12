@@ -9,6 +9,7 @@ What has not been decided is listed in the [architecture document](design/0001-a
 | Recorded | Decision | In full |
 | --- | --- | --- |
 | 2026-12-12 | Plan Studio is built in the open, as an open source project that others may use. | [Purpose](design/0001-architecture.md#purpose) |
+| 2026-12-12 | The tool is a web app that each owner runs on their own computer and opens in a browser. It is not hosted; hosting could be added later. | [Form](design/0001-architecture.md#form) |
 | 2026-12-12 | The repo's owner is its only code owner. | |
 | 2026-12-12 | This repo holds only the tool. Projects directed with it live in separate repos. | [Repo boundary](design/0001-architecture.md#repo-boundary) |
 | 2026-12-12 | Plan Studio is built with the same coordinator flow it serves, and eventually by using Plan Studio itself. | [Repo boundary](design/0001-architecture.md#repo-boundary) |
@@ -21,7 +22,7 @@ What has not been decided is listed in the [architecture document](design/0001-a
 | 2026-12-12 | A coordinator directs the work. Separate agents build and review each change. | [Coordinator workflow](../.claude/rules/coordinator.md#how-each-change-moves) |
 | 2026-12-12 | The coordinator picks the model and effort each time. Agent definitions do not fix them. | [Coordinator workflow](../.claude/rules/coordinator.md) |
 | 2026-12-12 | The coordinator may merge our own changes without asking once they are ready. A pull request from an outside contributor needs the owner's approval. | [When to merge](../.claude/rules/coordinator.md#when-to-merge) |
-| 2026-12-12 | CodeRabbit, free version, reviews every pull request and is part of the merge checks. Its rate limit does not block a merge. | [CodeRabbit](../.claude/rules/coordinator.md#coderabbit) |
+| 2026-12-12 | CodeRabbit, free version, reviews every pull request and is part of the merge checks. Its review does not block a merge while it is rate limited. | [CodeRabbit](../.claude/rules/coordinator.md#coderabbit) |
 | 2026-12-12 | Certain kinds of choice always go to the owner. | [What needs the owner](../CLAUDE.md#what-needs-the-owner) |
 | 2026-12-12 | Everything reaches `master` through a pull request, by squash merge, with Conventional Commits names. | [Git](../CLAUDE.md#git) |
 

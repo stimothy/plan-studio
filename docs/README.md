@@ -2,7 +2,7 @@
 
 This page is the index of the repo's documentation. It says what each document is for, who reads it, and when it is updated. Documents are updated in the same pull request as the change that affects them; the [documentation rule](../.claude/rules/documentation.md) covers how.
 
-In these documents, "the owner" means the maintainer of this repo, except in the design docs, where it is [a role](design/0001-architecture.md#who-is-involved) that any user of the tool can hold.
+What "the owner" means, in the design docs and elsewhere, is explained under [Who is involved](design/0001-architecture.md#who-is-involved).
 
 ## The documents
 

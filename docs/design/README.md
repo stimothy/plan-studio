@@ -6,7 +6,7 @@ Design docs explain what the tool is and how it works, so that both people and A
 
 | Document | What it covers |
 | --- | --- |
-| [0001-architecture.md](0001-architecture.md) | What Plan Studio is for, who is involved, how a decision reaches the owner and returns, the repo's boundary, and what is undecided |
+| [0001-architecture.md](0001-architecture.md) | What Plan Studio is for, its form, who is involved, how a decision reaches the owner and returns, the repo's boundary, and what is undecided |
 
 ## Rules for design docs
 

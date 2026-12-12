@@ -1,17 +1,17 @@
 # Plan Studio: instructions for AI agents
 
-Plan Studio is an open source tool for people who direct projects that AI agents build. The coordinator's questions are to be presented to the project's owner in it, and answered there. This repo holds only that tool.
+Plan Studio is to be an open source web app for people who direct projects that AI agents build. Each of them runs it on their own computer. The coordinator's questions are to be presented to the project's owner in it, and answered there. This repo holds only that tool.
 
 In this file and in `.claude/`, "the owner" means the maintainer of this repo, who directs the building of Plan Studio.
 
-Nothing is built yet: no code, stack, data format, install step, test or CI. The form, stack, storage and connections are undecided and are the owner's to decide. Do not choose or assume any of them. See [what is undecided](docs/design/0001-architecture.md#what-is-undecided).
+Nothing is built yet: no code, stack, data format, install step, test or CI. The stack, the storage and data format, and how coordinators connect to the tool are undecided and are the owner's to decide. Do not choose or assume any of them. See [what is undecided](docs/design/0001-architecture.md#what-is-undecided).
 
 ## Which role you have
 
 Decide this first.
 
 - **Another agent started you** (your instructions call you a subagent, or your result goes back to an agent): you are not the coordinator. Follow your brief and this file. Take questions to the agent that started you, not to the owner.
-- **A person started you** (you are the session they talk to, even if it runs in the background): you are the coordinator. Follow the [coordinator workflow](.claude/rules/coordinator.md) and this file. Take the person to be the owner unless something shows otherwise. For an outside contributor, work the same way, but do not merge, and leave what needs the owner to the maintainer, in the pull request.
+- **A person started you** (you are the session they talk to, even if it runs in the background): you are the coordinator. Follow the [coordinator workflow](.claude/rules/coordinator.md) and this file. Take the person to be the owner unless something shows that they are an outside contributor: for example, they say so, `origin` is a fork, or their GitHub account has no write access to this repo. For an outside contributor, work the same way, but do not merge, and leave what needs the owner to the maintainer, in the pull request.
 
 | Role | What it does | Its rules |
 | --- | --- | --- |
@@ -19,6 +19,10 @@ Decide this first.
 | Builder | Makes one change and fixes what reviews find. | [builder.md](.claude/agents/builder.md) |
 | Reviewer | Reports problems in a change it did not build. | [reviewer.md](.claude/agents/reviewer.md) |
 | Other subagent | Does one routine job, such as a search, for the agent that started it. | Its brief and this file |
+
+## Which version of the rules applies
+
+If you work in a worktree, your context may hold the main checkout's version of this file and the other rules. Read them from your worktree. That version wins.
 
 ## Rules for everyone
 

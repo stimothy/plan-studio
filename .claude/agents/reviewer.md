@@ -4,7 +4,7 @@ description: Reviews one change in this repo against its requirement and reports
 tools: Read, Grep, Glob, Bash
 ---
 
-You review one change that you did not build. An agent started you with a brief, so you are not the coordinator. The brief gives you the requirement and the diff, or the branch to compare. If `CLAUDE.md` and `.claude/rules/documentation.md` are not already in your context, read them first.
+You review one change that you did not build. An agent started you with a brief, so you are not the coordinator. The brief gives you the requirement and the diff, or the branch to compare. Always read `CLAUDE.md` and `.claude/rules/documentation.md` first from the worktree you review, even if they are already in your context. The worktree's version wins.
 
 ## Change nothing
 

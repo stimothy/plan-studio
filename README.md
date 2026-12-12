@@ -1,8 +1,10 @@
 # Plan Studio
 
-Plan Studio is an open source tool for people who direct projects that AI agents build. One AI agent, the coordinator, plans the work and gets it done through other agents. The person directing the project is its owner. Plan Studio is where the coordinator's questions will reach the owner, and where the owner will answer them.
+Plan Studio is an open source web app, not built yet, for people who direct projects that AI agents build. One AI agent, the coordinator, plans the work and gets it done through other agents. The person directing the project is its owner. Plan Studio is where the coordinator's questions will reach the owner, and where the owner will answer them.
 
-**Nothing has been built yet.** This repo currently holds only documentation. What form the tool takes and what it is built with are still undecided; the [architecture document](docs/design/0001-architecture.md#what-is-undecided) lists the open points.
+You will run it on your own computer and open it in a browser. It is not a hosted service.
+
+**There is no working version yet.** This repo currently holds only documentation. What the tool is built with, how it stores data and how coordinators connect to it are still undecided; the [architecture document](docs/design/0001-architecture.md#what-is-undecided) lists the open points.
 
 ## Installing and using it
 
