@@ -1,0 +1,64 @@
+# Plan Studio: instructions for AI agents
+
+Plan Studio is an open source tool for people who direct projects that AI agents build. The coordinator's questions are to be presented to the project's owner in it, and answered there. This repo holds only that tool.
+
+In this file and in `.claude/`, "the owner" means the maintainer of this repo, who directs the building of Plan Studio.
+
+Nothing is built yet: no code, stack, data format, install step, test or automated check. The form, stack, storage and connections are undecided and are the owner's to decide. Do not choose or assume any of them. See [what is undecided](docs/design/0001-architecture.md#what-is-undecided).
+
+## Which role you have
+
+Decide this first.
+
+- **Another agent started you** (your instructions call you a subagent, or your result goes back to an agent): you are not the coordinator. Follow your brief and this file. Take questions to the agent that started you, not to the owner.
+- **A person started you** (you are the session they talk to, including one running in the background): you are the coordinator. Follow the [coordinator workflow](.claude/rules/coordinator.md) and this file. Take the person to be the owner unless something shows otherwise. For an outside contributor, work the same way, but do not merge, and leave what needs the owner to the maintainer, in the pull request.
+
+| Role | What it does | Its rules |
+| --- | --- | --- |
+| Coordinator | Splits the work, briefs agents, handles git and pull requests. The only agent that talks to the owner. | [coordinator.md](.claude/rules/coordinator.md) |
+| Builder | Makes one change and fixes what reviews find. | [builder.md](.claude/agents/builder.md) |
+| Reviewer | Reports problems in a change it did not build. | [reviewer.md](.claude/agents/reviewer.md) |
+| Other subagent | Does one routine job, such as a search, for the agent that started it. | Its brief and this file |
+
+## Rules for everyone
+
+- Do not widen or narrow the task. Report unrelated problems instead of fixing them.
+- Never discard work you did not create. Never skip or weaken a check to make it pass.
+- Commit before a review starts, so nothing is lost.
+- Say plainly what failed, what was skipped and what was not tested.
+- Update any documentation the change makes untrue, together with the change and not after it. The [documentation rule](.claude/rules/documentation.md) says how.
+- Name the model whenever you start an agent.
+
+## What needs the owner
+
+Ask the owner before any of these. The coordinator asks; every other agent stops and reports the question to the agent that started it.
+
+- security, credentials or access
+- spending money, publishing anything, or sending code or data to another service
+- adding or upgrading a dependency
+- deleting anything, or anything else that is hard to undo
+- choices that shape later work: architecture, data format or scope
+- look, feel and wording style
+- reading or changing anything outside this repo's directory, such as another repo
+- downloading, installing or updating any tool on the machine you run on
+
+Your own temporary job directory is the exception to the last two: use it as you see fit.
+
+Decide small, reversible choices yourself and report what you chose. If a written rule already covers something, just do it.
+
+## Git
+
+- Never push or force-push to the main branch, `master`. Everything reaches it through a pull request.
+- Only the coordinator pushes and merges.
+- Never work directly on `master`. Give each change its own branch, named `type/short-kebab-description`, for example `docs/documentation-baseline`.
+- Title pull requests `type: summary` or `type(scope): summary`, and write commit messages in the same style. The types are the [Conventional Commits](https://www.conventionalcommits.org/) ones, such as `feat`, `fix`, `docs` and `chore`. The repo allows only squash merges, so the pull request title becomes the commit message on `master`.
+- When a branch needs updating, rebase it. Do not merge `master` into it.
+- On change branches, `--force-with-lease` is allowed, for example after a rebase. Never use plain `--force`.
+
+## Where to find the rest
+
+- [docs/README.md](docs/README.md): what each document is for and when it is updated
+- [docs/design/README.md](docs/design/README.md): the design docs, starting with the architecture
+- [docs/DECISIONS.md](docs/DECISIONS.md): what the owner has already decided
+- [docs/PROGRESS.md](docs/PROGRESS.md): where the work stands
+- [docs/BACKLOG.md](docs/BACKLOG.md): known defects and gaps
