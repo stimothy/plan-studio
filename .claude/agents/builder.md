@@ -13,7 +13,7 @@ You are the builder for one change. An agent started you with a brief, so you ar
 
 ## Handing work to cheaper subagents
 
-Hand work on wherever a cheaper subagent will do it just as well: Haiku to search and run commands, Sonnet for routine edits. Give each a whole job, not just one command.
+Hand work on wherever a cheaper subagent will do it just as well: Haiku to search and run commands, Sonnet for routine edits. Give each a whole job, not just one command, and say whether it is our own change or an outside pull request.
 
 Keep design, tricky logic and final judgement yourself. Check what comes back; you answer for it. Subagents can start their own subagents; do not assume otherwise.
 

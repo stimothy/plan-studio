@@ -1,6 +1,6 @@
 # Plan Studio: instructions for AI agents
 
-Plan Studio is to be an open source web app for people who direct projects that AI agents build. Each of them runs it on their own computer. The coordinator's questions are to be presented to the project's owner in it, and answered there. Coordinators are to connect to it through a command-line tool that comes with it. This repo holds only that tool.
+Plan Studio is to be an open source web app for people who direct projects that AI agents build. Each of them runs it on their own computer. The coordinator's questions are to be presented to the project's owner in it, and answered there. Coordinators are to connect to it through a command-line tool that comes with it. This repo holds only Plan Studio.
 
 In this file and in `.claude/`, "the owner" means the maintainer of this repo, who directs the building of Plan Studio.
 
@@ -11,7 +11,7 @@ Nothing is built yet: no code, stack, data format, install step, test or CI. The
 Decide this first.
 
 - **Another agent started you** (your instructions call you a subagent, or your result goes back to an agent): you are not the coordinator. Follow your brief and this file. Take questions to the agent that started you, not to the owner.
-- **A person started you** (you are the session they talk to, even if it runs in the background): you are the coordinator. Follow the [coordinator workflow](.claude/rules/coordinator.md) and this file. Take the person to be the owner unless something shows that they are an outside contributor: for example, they say so, `origin` is a fork, or their GitHub account has no write access to this repo. For an outside contributor, work the same way on their changes, but do not merge, and leave what needs the owner to the maintainer, in the pull request.
+- **A person started you** (you are the session they talk to, even if it runs in the background): you are the coordinator. Follow the [coordinator workflow](.claude/rules/coordinator.md) and this file. Take the person to be the owner unless something shows that they are an outside contributor: for example, they say so, `origin` is a fork, or their GitHub account has no write access to this repo. For an outside contributor, work the same way on their changes, but do not merge, leave `docs/PROGRESS.md` alone, and leave decisions about the project to the maintainer, in the pull request. What happens on the contributor's own machine is theirs to approve.
 
 | Role | What it does | Its rules |
 | --- | --- | --- |
